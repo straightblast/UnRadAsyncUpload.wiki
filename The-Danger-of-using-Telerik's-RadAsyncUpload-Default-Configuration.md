@@ -1,7 +1,7 @@
 			** The Danger of using Telerik's RadAsyncUpload Default Configuration **
                                       By: @straight_blast
                                     Date: Feburary 01, 2017
-		       Product URL: http://www.telerik.com/products/aspnet-ajax/asyncupload.aspx
+		  Product URL: http://www.telerik.com/products/aspnet-ajax/asyncupload.aspx
 
 The Telerik UI Suite is a popular choice of widgets used by ASP.NET developers to bring seamless user interaction to the web interface. One of the widget that comes with the ASP.NET AJAX UI collection is the RadAsyncUpload.
 
