@@ -855,6 +855,8 @@ We're going to perform a POST request with the new 'rauPostData', with the 'Uplo
 
 When browse to http://localhost:8301/TelerikUI_for_AspNetAjax/shell.aspx, the web shell gets executed.
 
+![shell](https://github.com/straightblast/UnRadAsyncUpload/blob/master/shell.png)
+
 -== Conclusion ==-
 
 It is dangerous to use the RadAsyncUpload's default configuration as it could lead to arbitrary file upload. 
